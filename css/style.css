@@ -1,0 +1,78 @@
+body {
+  font-family: vazir;
+}
+a {
+  cursor: pointer;
+}
+button {
+  cursor: pointer;
+}
+.container {
+  max-width: 1224px;
+  margin: 0 auto;
+}
+.part1{
+    background-image: url(../img/Subtract.png);
+
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+nav a {
+  padding-left: 40px;
+}
+header a {
+  color: rgba(51, 51, 51, 1);
+  font-size: 14px;
+  font-weight: 800;
+}
+header h1 {
+  font-size: 18px;
+  font-weight: 800;
+}
+.intro {
+  display: flex;
+  align-items: center;
+  margin-top: 60px;
+}
+.intro1 h2 {
+  font-size: 36px;
+  font-weight: 800;
+  color: rgba(51, 51, 51, 1);
+  padding-bottom: 30px;
+}
+.intro1 p {
+  color: rgba(130, 130, 130, 1);
+  font-size: 14px;
+  font-weight: 500;
+  padding-bottom: 50px;
+}
+.intro1 {
+  margin-left: 180px;
+}
+.intro1 button {
+  background-color: rgba(60, 166, 66, 1);
+  font-size: 14px;
+  font-weight: 700;
+  font-family: vazir;
+  width: 108px;
+  height: 38px;
+  border-radius: 64px;
+  color: rgba(255, 255, 255, 1);
+}
+@media (max-width: 1224px){
+    .container{
+        max-width: 768px;
+    }
+    .intro2 img{
+        width: 382px;
+        height: 262px;
+    }
+.intro1{
+    margin-left: 18px;
+}
+  
+}
